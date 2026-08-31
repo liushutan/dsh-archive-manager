@@ -54,25 +54,25 @@ Published package: [`@michengai/dsh-archive-manager@0.1.13`](https://www.npmjs.c
 - Replaced the README header with the product banner.
 - Removed local-only documentation from repository tracking.
 
-Release tag: [`v0.1.12`](https://github.com/MichengAI/dsh-archive-manager/tree/v0.1.12).
+Release tag: [`v0.1.12`](https://github.com/liushutan/dsh-archive-manager/tree/v0.1.12).
 
 ## 0.1.11 — 2026-08-17
 
 - Fixed settings-page filtering, tombstone bypasses, and cold-reuse behavior.
 - Removed obsolete client cascade code and normalized reused workspace paths.
 
-Release tag: [`v0.1.11`](https://github.com/MichengAI/dsh-archive-manager/tree/v0.1.11).
+Release tag: [`v0.1.11`](https://github.com/liushutan/dsh-archive-manager/tree/v0.1.11).
 
 ## 0.1.10 — 2026-08-17
 
 - Isolated Escape handling in archive confirmation dialogs.
 - Counted only visible conversations in archive totals.
 
-Release tag: [`v0.1.10`](https://github.com/MichengAI/dsh-archive-manager/tree/v0.1.10).
+Release tag: [`v0.1.10`](https://github.com/liushutan/dsh-archive-manager/tree/v0.1.10).
 
 ## 0.1.9 — 2026-08-17
 
 - Removed client-side cascade deletes and surfaced sidebar operation errors.
 - Restyled the project filter and refreshed plugin documentation.
 
-Release tag: [`v0.1.9`](https://github.com/MichengAI/dsh-archive-manager/tree/v0.1.9).
+Release tag: [`v0.1.9`](https://github.com/liushutan/dsh-archive-manager/tree/v0.1.9).
