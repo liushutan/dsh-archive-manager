@@ -10,20 +10,20 @@ Published release notes are retained below; new versions are added without remov
 - Restored the alpha Workspace navigation service required by the sidebar, conversation view, and directory picker when Archive Manager replaces the stock Workspace UI.
 - Bound observable stores at the Settings boundary and kept subagent-lineage indexing local, preventing archived-chat startup and rendering failures on the alpha release.
 
-Published package: [`@michengai/dsh-archive-manager@0.1.18`](https://www.npmjs.com/package/@michengai/dsh-archive-manager/v/0.1.18).
+Published package: [`@liushutan/dsh-archive-manager@0.1.18`](https://www.npmjs.com/package/@liushutan/dsh-archive-manager/v/0.1.18).
 
 ## 0.1.17 — 2026-08-28
 
 - Enabled npm Trusted Publishing through the repository's GitHub Actions release workflow.
 
-Published package: [`@michengai/dsh-archive-manager@0.1.17`](https://www.npmjs.com/package/@michengai/dsh-archive-manager/v/0.1.17).
+Published package: [`@liushutan/dsh-archive-manager@0.1.17`](https://www.npmjs.com/package/@liushutan/dsh-archive-manager/v/0.1.17).
 
 ## 0.1.16 — 2026-08-27
 
 - Added a restore icon to archived-group bulk action menus for consistent action affordances.
 - Shortened the ungrouped bulk action labels to **Restore all** and **Delete all**, avoiding repeated context and reducing menu width.
 
-Published package: [`@michengai/dsh-archive-manager@0.1.16`](https://www.npmjs.com/package/@michengai/dsh-archive-manager/v/0.1.16).
+Published package: [`@liushutan/dsh-archive-manager@0.1.16`](https://www.npmjs.com/package/@liushutan/dsh-archive-manager/v/0.1.16).
 
 ## 0.1.15 — 2026-08-26
 
@@ -31,7 +31,7 @@ Published package: [`@michengai/dsh-archive-manager@0.1.16`](https://www.npmjs.c
 - Cleared workspace and projection-cache tombstones when a session ID is reused, preventing valid replacement sessions from being blocked.
 - Corrected batch deletion feedback and duplicate restore submission handling, and aligned client batch counts with the host's authoritative archive set.
 
-Published package: [`@michengai/dsh-archive-manager@0.1.15`](https://www.npmjs.com/package/@michengai/dsh-archive-manager/v/0.1.15).
+Published package: [`@liushutan/dsh-archive-manager@0.1.15`](https://www.npmjs.com/package/@liushutan/dsh-archive-manager/v/0.1.15).
 
 ## 0.1.14 — 2026-08-24
 
@@ -39,14 +39,14 @@ Published package: [`@michengai/dsh-archive-manager@0.1.15`](https://www.npmjs.c
 - Added archived-chat sorting by last update, creation time, or title, backed by authoritative host creation metadata.
 - Added confirmation, success, and partial-failure feedback for batch archive operations.
 
-Published package: [`@michengai/dsh-archive-manager@0.1.14`](https://www.npmjs.com/package/@michengai/dsh-archive-manager/v/0.1.14).
+Published package: [`@liushutan/dsh-archive-manager@0.1.14`](https://www.npmjs.com/package/@liushutan/dsh-archive-manager/v/0.1.14).
 
 ## 0.1.13 — 2026-08-23
 
 - Added bilingual changelogs covering the five most recent releases.
 - Linked the release history from both README editions and included it in the npm package.
 
-Published package: [`@michengai/dsh-archive-manager@0.1.13`](https://www.npmjs.com/package/@michengai/dsh-archive-manager/v/0.1.13).
+Published package: [`@liushutan/dsh-archive-manager@0.1.13`](https://www.npmjs.com/package/@liushutan/dsh-archive-manager/v/0.1.13).
 
 ## 0.1.12 — 2026-08-18
 

@@ -83,9 +83,9 @@ await loadBundle(RUNTIME_BUNDLE);
 const runtime = materialize("@deepseek-ai/dsh-client-runtime");
 await loadBundle(CLIENT_BUNDLE);
 const legacyRequests = [];
-const legacyBundle = materialize("@michengai/dsh-archive-manager", { requests: legacyRequests });
+const legacyBundle = materialize("@liushutan/dsh-archive-manager", { requests: legacyRequests });
 const alphaRequests = [];
-const bundle = materialize("@michengai/dsh-archive-manager", {
+const bundle = materialize("@liushutan/dsh-archive-manager", {
 	requests: alphaRequests,
 	staticModules: {
 		...statics,
